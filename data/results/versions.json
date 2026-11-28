@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-11-28T01:18:00.335Z",
+  "resolvedAt": "2026-11-28T23:31:13.284Z",
   "policy": "latest stable npm dist-tag and latest non-prerelease GitHub release",
   "node": "v22.23.5",
   "bundlers": {
