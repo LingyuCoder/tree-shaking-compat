@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T00:48:04.928Z",
-  "inventoryGeneratedAt": "2026-12-05T00:47:57.661Z",
+  "generatedAt": "2026-12-05T23:56:47.146Z",
+  "inventoryGeneratedAt": "2026-12-05T23:56:41.751Z",
   "definition": "Deduplicated executable corpus generated from every configured upstream tree-shaking suite. Exact upstream paths remain attached as provenance.",
   "sourceCoverage": {
     "esbuild": {

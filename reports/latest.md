@@ -1,6 +1,6 @@
 # Latest tree-shaking conformance report
 
-Generated: `2026-12-05T00:56:07.188Z`
+Generated: `2026-12-06T00:05:33.585Z`
 
 This production-only report contains **547 source-calibrated cases**: 506 exact-release upstream fixtures and 41 focused cross-bundler probes. A case enters the matrix only after at least one of its source bundlers passes the same portable oracle. Every reportable case appears exactly once in Table 3.
 
