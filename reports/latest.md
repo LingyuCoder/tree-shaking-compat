@@ -1,6 +1,6 @@
 # Latest tree-shaking conformance report
 
-Generated: `2026-12-06T00:05:33.585Z`
+Generated: `2026-12-07T00:10:27.837Z`
 
 This production-only report contains **547 source-calibrated cases**: 506 exact-release upstream fixtures and 41 focused cross-bundler probes. A case enters the matrix only after at least one of its source bundlers passes the same portable oracle. Every reportable case appears exactly once in Table 3.
 
@@ -18,7 +18,7 @@ Each source row contains only cases that pass that source bundler's own baseline
 
 | Source | Calibrated cases | Rollup | Rolldown | webpack | Rspack | esbuild | Parcel | Bun | Turbopack |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [rollup](https://github.com/rollup/rollup) | 191 | 191/191 (100.0%) | 94/191 (49.2%) | 129/191 (67.5%) | 130/191 (68.1%) | 58/191 (30.4%) | 136/191 (71.2%) | 60/191 (31.4%) | 44/126 (34.9%) |
+| [rollup](https://github.com/rollup/rollup) | 191 | 191/191 (100.0%) | 94/191 (49.2%) | 129/191 (67.5%) | 130/191 (68.1%) | 58/191 (30.4%) | 135/191 (70.7%) | 60/191 (31.4%) | 44/126 (34.9%) |
 | [rolldown](https://github.com/rolldown/rolldown) | 117 | 100/117 (85.5%) | 117/117 (100.0%) | 101/117 (86.3%) | 105/117 (89.7%) | 93/117 (79.5%) | 94/113 (83.2%) | 87/117 (74.4%) | 66/88 (75.0%) |
 | [webpack](https://github.com/webpack/webpack) | 91 | 46/64 (71.9%) | 43/64 (67.2%) | 91/91 (100.0%) | 72/91 (79.1%) | 45/64 (70.3%) | 27/64 (42.2%) | 40/64 (62.5%) | 51/64 (79.7%) |
 | [rspack](https://github.com/web-infra-dev/rspack) | 152 | 105/132 (79.5%) | 107/132 (81.1%) | 143/152 (94.1%) | 152/152 (100.0%) | 110/132 (83.3%) | 62/132 (47.0%) | 100/132 (75.8%) | 111/131 (84.7%) |
@@ -38,7 +38,7 @@ Each source row contains only cases that pass that source bundler's own baseline
 | annotations | 14 | 11/13 (84.6%) | 13/13 (100.0%) | 12/14 (85.7%) | 11/14 (78.6%) | 12/13 (92.3%) | 10/13 (76.9%) | 8/13 (61.5%) | 6/9 (66.7%) |
 | classes | 35 | 25/31 (80.6%) | 21/31 (67.7%) | 26/35 (74.3%) | 25/35 (71.4%) | 17/31 (54.8%) | 19/31 (61.3%) | 16/31 (51.6%) | 8/15 (53.3%) |
 | functions | 20 | 17/20 (85.0%) | 13/20 (65.0%) | 15/20 (75.0%) | 15/20 (75.0%) | 8/20 (40.0%) | 17/20 (85.0%) | 4/20 (20.0%) | 3/7 (42.9%) |
-| object-paths | 37 | 35/37 (94.6%) | 10/37 (27.0%) | 19/37 (51.4%) | 19/37 (51.4%) | 8/37 (21.6%) | 21/37 (56.8%) | 10/37 (27.0%) | 9/24 (37.5%) |
+| object-paths | 37 | 35/37 (94.6%) | 10/37 (27.0%) | 19/37 (51.4%) | 19/37 (51.4%) | 8/37 (21.6%) | 20/37 (54.1%) | 10/37 (27.0%) | 9/24 (37.5%) |
 | statements | 87 | 80/85 (94.1%) | 63/85 (74.1%) | 78/87 (89.7%) | 78/87 (89.7%) | 56/85 (65.9%) | 65/85 (76.5%) | 51/85 (60.0%) | 35/64 (54.7%) |
 | assets | 13 | 11/13 (84.6%) | 10/13 (76.9%) | 12/13 (92.3%) | 12/13 (92.3%) | 10/13 (76.9%) | 3/9 (33.3%) | 10/13 (76.9%) | 4/9 (44.4%) |
 | configuration | 25 | 21/22 (95.5%) | 9/22 (40.9%) | 18/25 (72.0%) | 17/25 (68.0%) | 6/22 (27.3%) | 14/22 (63.6%) | 5/22 (22.7%) | 6/13 (46.2%) |
@@ -444,7 +444,7 @@ Rows are grouped by capability family and put Rspack failures/misses first, so e
 | [upstream/rollup/form-pipeline-destructured-known-arguments](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/destructured-known-arguments) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | kept REMOVED |
 | [upstream/rollup/form-pipeline-nested-member-access](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/nested-member-access) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ✅ | ◐ | ◇ | ◐ | kept removed8 |
 | [upstream/rollup/form-pipeline-object-expression-computed-properties](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/object-expression/computed-properties) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | kept removed |
-| [upstream/rollup/form-pipeline-object-tree-shaking-issue-5734](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/object-tree-shaking-issue-5734) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ✅ | ✅ | ✅ | ◇ | ◐ | lost KW_PRESERVE |
+| [upstream/rollup/form-pipeline-object-tree-shaking-issue-5734](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/object-tree-shaking-issue-5734) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ✅ | ◐ | ✅ | ◇ | ◐ | lost KW_PRESERVE |
 | [upstream/rollup/form-pipeline-object-tree-shaking-with-this](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/object-tree-shaking-with-this) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | kept team |
 | [upstream/rollup/form-pipeline-property-setters-and-getters-shadowed-setters](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/property-setters-and-getters/shadowed-setters) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | kept removed |
 | [upstream/rollup/form-pipeline-template-literal-computed-properties](https://github.com/rollup/rollup/tree/f7026ae74d6bf9927402a937bd7c46e0e927bc63/test/form/samples/template-literal/computed-properties) | rollup | object-paths | snapshot markers | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | ◐ | kept removed |
