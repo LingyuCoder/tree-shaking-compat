@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-12-07T00:01:34.239Z",
+  "resolvedAt": "2026-12-08T06:01:53.809Z",
   "policy": "latest stable npm dist-tag and latest non-prerelease GitHub release",
   "node": "v22.23.5",
   "bundlers": {
@@ -11,7 +11,7 @@
     "esbuild": "0.28.2",
     "parcel": "2.16.4",
     "bun": "1.4.5",
-    "turbopack": "16.5.0"
+    "turbopack": "16.5.1"
   },
   "packages": {
     "@parcel/config-default": "2.16.4",
@@ -21,7 +21,7 @@
     "@rollup/plugin-node-resolve": "16.0.3",
     "@rspack/core": "2.3.6",
     "esbuild": "0.28.2",
-    "next": "16.5.0",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rolldown": "1.4.0",

@@ -1,12 +1,12 @@
 # Latest tree-shaking conformance report
 
-Generated: `2026-12-07T00:10:27.837Z`
+Generated: `2026-12-08T06:10:54.004Z`
 
 This production-only report contains **547 source-calibrated cases**: 506 exact-release upstream fixtures and 41 focused cross-bundler probes. A case enters the matrix only after at least one of its source bundlers passes the same portable oracle. Every reportable case appears exactly once in Table 3.
 
 637 inventoried cases without a portable oracle and 186 portable-oracle cases that do not pass any source baseline remain in the machine-readable corpus. Both groups are intentionally omitted from all three tables and all statistics.
 
-Releases: Rollup `4.70.0`; Rolldown `1.4.0`; webpack `5.113.0`; Rspack `2.3.6`; esbuild `0.28.2`; Parcel `2.16.4`; Bun `1.4.5`; Turbopack `16.5.0`.
+Releases: Rollup `4.70.0`; Rolldown `1.4.0`; webpack `5.113.0`; Rspack `2.3.6`; esbuild `0.28.2`; Parcel `2.16.4`; Bun `1.4.5`; Turbopack `16.5.1`.
 
 > ✅ = portable oracle passed; ◐ = runtime passed but removable code remained; ❌ = build/runtime/oracle failure; — = source-specific and not portable to that adapter; ◇ = this adapter could not apply the case's available oracle. Pass rates use ✅ / (✅ + ◐ + ❌); — and ◇ are excluded from the denominator.
 
