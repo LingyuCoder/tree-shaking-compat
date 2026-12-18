@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "resolvedAt": "2026-12-17T21:55:56.508Z",
+  "resolvedAt": "2026-12-18T21:47:40.877Z",
   "policy": "latest stable npm dist-tag and latest non-prerelease GitHub release",
-  "node": "v22.23.5",
+  "node": "v22.24.0",
   "bundlers": {
-    "rollup": "5.0.2",
+    "rollup": "5.0.4",
     "rolldown": "1.5.1",
-    "webpack": "5.113.0",
+    "webpack": "5.114.1",
     "rspack": "2.3.7",
     "esbuild": "0.28.2",
     "parcel": "2.16.4",
@@ -25,8 +25,8 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rolldown": "1.5.1",
-    "rollup": "5.0.2",
-    "webpack": "5.113.0"
+    "rollup": "5.0.4",
+    "webpack": "5.114.1"
   },
   "bun": {
     "repository": "oven-sh/bun",
